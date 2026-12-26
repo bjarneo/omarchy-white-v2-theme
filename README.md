@@ -2,9 +2,7 @@
 
 This light theme pairs the White palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Aperture, Folds, Fluting, Vellum](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Aperture, Folds, Fluting, Vellum](screenshots/gallery.webp)
 
 ## Install
 
